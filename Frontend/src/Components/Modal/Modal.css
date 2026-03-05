@@ -1,0 +1,33 @@
+.add-product-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+.add-product-modal {
+  background-color: #fff;
+  width: 800px;
+  height: auto;
+  overflow-y: auto;
+  position: relative;
+  box-sizing: border-box;
+  padding: 32px;
+}
+.add-product-modal .close-btn {
+  border: none;
+  background: transparent;
+}
+.add-product-modal .modal-title h3 {
+  font-size: 36px;
+  font-weight: 600;
+}
+.add-product-modal .modal-inputs form label {
+  font-size: 18px;
+  font-weight: 500;
+}

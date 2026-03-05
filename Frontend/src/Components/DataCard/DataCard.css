@@ -1,0 +1,46 @@
+.card-div {
+  padding: 20px;
+  border: 1px solid #000;
+  width: 400px;
+  margin: 10px;
+  color: #000;
+}
+.card-div .img-div img {
+  width: 200px;
+  height: 200px;
+  margin-bottom: 20px;
+  object-fit: contain;
+}
+.card-div p {
+  font-size: 18px;
+}
+.card-div .btn-div {
+  display: flex;
+  justify-content: start;
+  align-items: start;
+  gap: 10px;
+}
+.card-div button {
+  width: 100px;
+  padding: 15px 20px;
+  font-size: 16px;
+  color: #fff;
+  border-radius: 10px;
+  transition: 0.3s ease-in-out;
+}
+.card-div .btn-div .edit-btn {
+  border: 1px solid #198754;
+  background: #198754;
+}
+.card-div .btn-div .remove-btn {
+  border: 1px solid #dc3545;
+  background: #dc3545;
+}
+.card-div .btn-div .edit-btn:hover {
+  background: #fff;
+  color: #000;
+}
+.card-div .btn-div .remove-btn:hover {
+  background: #fff;
+  color: #000;
+}

@@ -1,0 +1,44 @@
+.header {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+  background: #fff;
+  box-shadow: 10px 0 38px rgba(0, 0, 0, 0.3), 0 15px 12px rgba(0, 0, 0, 0.22);
+  background: #000000;
+  color: #fff;
+}
+
+.header .nav-menu ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.header .nav-menu ul li a {
+  padding: 20px 20px;
+  display: inline-block;
+  font-size: 20px;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s ease-in-out;
+}
+.header .nav-menu ul li a:hover {
+  color: #00a6ff;
+}
+.header .nav-menu ul li a.active {
+  color: #00a6ff;
+}
+.header .login-signup a {
+  color: #fff;
+}
+.header .search-area input {
+  background-color: transparent;
+  border: 1px solid #fff;
+  outline: none;
+  color: #fff;
+  border-radius: 10px;
+  padding: 10px 20px;
+}
+.header .search-area input::placeholder {
+  color: #fff;
+}
